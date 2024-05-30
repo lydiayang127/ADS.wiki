@@ -1,0 +1,1 @@
+Creative Bioarray has an experienced scientific research team and advanced platforms. [Our cell culture](https://cell.creative-bioarray.com/) capabilities cover adherent culture, suspension culture, basic culture for fundamental research and large-scale culture for manufacturing.
